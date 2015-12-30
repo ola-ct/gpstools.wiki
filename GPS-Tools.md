@@ -1,6 +1,6 @@
 # GPS-Tools
 
-Eine Sammlung von Perl-Skripten sowie C++-Klassen und darauf aufbauenden Werkzeugen zur Analyse und Bearbeitung von GPS-Daten, insbesondere von Tracks:
+_Eine Sammlung von Perl-Skripten sowie C++-Klassen und darauf aufbauenden Werkzeugen zur Analyse und Bearbeitung von GPS-Daten, insbesondere von Tracks_
 
 **areameter**: Flächeninhalte von Tracks berechnen.
 
